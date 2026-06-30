@@ -1,0 +1,6 @@
+{
+  "name": "Aji Ntssamho",
+  "description": "An interactive, stylized romantic lyric player and apology generator inspired by the famous Moroccan programmer humor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
